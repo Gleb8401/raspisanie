@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-06T15:00:31+03:00",
- "ok": true,
- "note": ""
+ "checkedAt": "2026-12-06T15:30:34+03:00",
+ "ok": false,
+ "note": "fetch failed"
 }
